@@ -1,6 +1,6 @@
 # africa-quiz
 
-A quiz app testing knowledge of Nigeria and South Africa
+A quiz app testing knowledge of Nigeria and South Africa test
 
 ### Deployment Instructions
 
